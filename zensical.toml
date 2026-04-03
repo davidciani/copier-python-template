@@ -1,0 +1,50 @@
+[project]
+site_name = "Python Template"
+site_url = "https://davidciani.github.io/copier-python-template/"
+site_description = "Copier template for a Python package"
+site_author = "David Ciani"
+copyright = "&copy; 2026 David Ciani."
+repo_url = "https://github.com/davidciani/copier-python-template"
+repo_name = "davidciani/copier-python-template"
+
+docs_dir = "docs"
+site_dir = "site"
+
+nav = [
+  { "Home" = "index.md" },
+  #{ "Tutorial" = "tutorial.md" },
+  #{ "Project Structure" = "project_structure.md" },
+  #{ "GitHub Actions" = "github_actions.md" },
+  #{ "Prompts" = "prompts.md" },
+  #{ "PyPI Release Checklist" = "pypi_release_checklist.md" },
+  #{ "Design Decisions" = "design_decisions.md" },
+  #{ "Troubleshooting" = "troubleshooting.md" },
+]
+
+[project.theme]
+font.text = "Inter"
+font.code = "Source Code Pro"
+
+[project.theme.icon]
+logo = "lucide/app-window"
+repo = "fontawesome/brands/git-alt"
+
+# Automatic mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "lime"
+media = "(prefers-color-scheme: light)"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "lime"
+media = "(prefers-color-scheme: dark)"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"

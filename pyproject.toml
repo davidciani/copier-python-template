@@ -1,0 +1,57 @@
+[project]
+name = "copier-python-template"
+version = "0.2.0"
+description = "A Copier template for Python projects"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+authors = [
+    { name = "David Ciani", email = "dciani@davidciani.com" }
+]
+dependencies = [
+    "copier>=9.14.1",
+    "copier-template-extensions>=0.3.3"
+]
+
+[dependency-groups]
+dev = [
+    { include-group = "lint" },
+    { include-group = "test" },
+    { include-group = "tools" },
+]
+
+lint = [
+    "ruff",
+]
+test = [
+    "coverage",
+    "pytest",
+    "pytest-cookies",
+    "ty",
+    "ipdb",
+]
+tools = [
+    "rust-just>=1.42.4",
+    "pysentry-rs",
+    "pip-audit"
+]
+docs = [
+    "zensical",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.ty.src]
+include = ["**/*.py"]
